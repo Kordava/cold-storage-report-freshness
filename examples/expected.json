@@ -1,0 +1,7 @@
+{
+  "device": "freezer-7",
+  "collected_at": "2026-03-01T10:00:00Z",
+  "received_at": "2026-03-01T12:00:00Z",
+  "status": "fresh",
+  "celsius": -18
+}

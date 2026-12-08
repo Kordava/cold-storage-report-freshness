@@ -1,0 +1,10 @@
+{
+  "report": {
+    "device": "freezer-7",
+    "collected_at": "2026-03-01T10:00:00Z",
+    "received_at": "2026-03-01T12:00:00Z",
+    "celsius": -18
+  },
+  "now": "2026-03-01T12:00:00Z",
+  "ttl_seconds": 60
+}

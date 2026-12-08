@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cold-storage-report-freshness"
+description = "Cold Storage Report Freshness"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+cold-storage-report-freshness = "cold_storage_report_freshness:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["cold_storage_report_freshness"]
